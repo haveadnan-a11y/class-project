@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bahria Foundation College Wah Campus</title>
+</head>
+
+<body>
+
+    <h1>Bahria Foundation College Wah Campus</h1>
+
+    <p>Bahria Foundation College Wah Campus is located in Wah Cantt.</p>
+    <p>It is a well-known educational institution.</p>
+
+    <h2>Number of Students</h2>
+    <p>About 1500 students study here.</p>
+
+    <h2>Streams Offered</h2>
+    <p>Science</p>
+    <p>Pre-Medical</p>
+    <p>Pre-Engineering</p>
+    <p>Computer Science</p>
+    <p>Commerce</p>
+
+    <h2>Facilities</h2>
+    <p>Computer Lab</p>
+    <p>Library</p>
+    <p>Science Lab</p>
+    <p>Playground</p>
+
+</body>
+
+</html>
